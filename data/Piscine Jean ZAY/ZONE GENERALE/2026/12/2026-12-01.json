@@ -868,5 +868,15 @@
     "etablissement_etalib": "Piscine Jean ZAY",
     "fmicourante": 21,
     "datemiseajour": "2026-12-01T17:45:00+00:00"
+  },
+  "2026-12-01T18:50:00+01:00": {
+    "fmizonlib": "ZONE GENERALE",
+    "fmizonnum": 24,
+    "sortie": 139,
+    "fmizonmax": 200,
+    "entree": 161,
+    "etablissement_etalib": "Piscine Jean ZAY",
+    "fmicourante": 22,
+    "datemiseajour": "2026-12-01T17:50:00+00:00"
   }
 }
