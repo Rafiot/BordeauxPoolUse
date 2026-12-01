@@ -98,5 +98,15 @@
     "etablissement_etalib": "Piscine Tissot",
     "fmicourante": 6,
     "datemiseajour": "2026-12-01T12:55:00+00:00"
+  },
+  "2026-12-01T14:00:00+01:00": {
+    "fmizonlib": "Zone G\u00e9n\u00e9rale",
+    "fmizonnum": 9,
+    "sortie": 16,
+    "fmizonmax": 342,
+    "entree": 20,
+    "etablissement_etalib": "Piscine Tissot",
+    "fmicourante": 4,
+    "datemiseajour": "2026-12-01T13:00:00+00:00"
   }
 }
