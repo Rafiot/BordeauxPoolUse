@@ -648,5 +648,15 @@
     "etablissement_etalib": "Piscine Grand Parc",
     "fmicourante": 54,
     "datemiseajour": "2026-12-08T18:30:00+00:00"
+  },
+  "2026-12-08T19:40:00+01:00": {
+    "fmizonlib": "Zone G\u00e9n\u00e9rale",
+    "fmizonnum": 14,
+    "sortie": 506,
+    "fmizonmax": 220,
+    "entree": 555,
+    "etablissement_etalib": "Piscine Grand Parc",
+    "fmicourante": 49,
+    "datemiseajour": "2026-12-08T18:40:00+00:00"
   }
 }
