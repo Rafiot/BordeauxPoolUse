@@ -728,5 +728,15 @@
     "etablissement_etalib": "Piscine Galin",
     "fmicourante": -9,
     "datemiseajour": "2026-12-12T16:45:00+00:00"
+  },
+  "2026-12-12T18:00:00+01:00": {
+    "fmizonlib": "Zone Bassins",
+    "fmizonnum": 12,
+    "sortie": 269,
+    "fmizonmax": 400,
+    "entree": 244,
+    "etablissement_etalib": "Piscine Galin",
+    "fmicourante": -25,
+    "datemiseajour": "2026-12-12T17:00:00+00:00"
   }
 }
