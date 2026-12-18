@@ -518,5 +518,15 @@
     "etablissement_etalib": "Piscine Judaique - Jean Boiteux",
     "fmicourante": -58,
     "datemiseajour": "2026-12-18T17:50:00+00:00"
+  },
+  "2026-12-18T19:00:00+01:00": {
+    "fmizonlib": "Est",
+    "fmizonnum": 8,
+    "sortie": 412,
+    "fmizonmax": 500,
+    "entree": 369,
+    "etablissement_etalib": "Piscine Judaique - Jean Boiteux",
+    "fmicourante": -43,
+    "datemiseajour": "2026-12-18T18:00:00+00:00"
   }
 }
