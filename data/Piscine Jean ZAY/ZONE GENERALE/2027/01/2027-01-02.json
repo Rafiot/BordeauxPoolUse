@@ -98,5 +98,15 @@
     "etablissement_etalib": "Piscine Jean ZAY",
     "fmicourante": 15,
     "datemiseajour": "2027-01-02T09:25:00+00:00"
+  },
+  "2027-01-02T10:30:00+01:00": {
+    "fmizonlib": "ZONE GENERALE",
+    "fmizonnum": 24,
+    "sortie": 4,
+    "fmizonmax": 200,
+    "entree": 18,
+    "etablissement_etalib": "Piscine Jean ZAY",
+    "fmicourante": 14,
+    "datemiseajour": "2027-01-02T09:30:00+00:00"
   }
 }
